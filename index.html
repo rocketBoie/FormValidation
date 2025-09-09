@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="bg-gray-50">
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 grid-rows-2 gap-4 p-4">
+        <div class="flex justify-center items-center w-full h-[50vh] sm:h-[60vh] lg:h-[50vh]">
+            <h1 id="d1" class="text-3xl sm:text-4xl lg:text-5xl text-center">SOMETHING <br/> DELICIOUS IS <br/> COOKING</h1>
+        </div>
+
+        <div class="flex justify-center items-center flex-col w-full h-[50vh] sm:h-[60vh] lg:h-[50vh] gap-8 bg-[#A9553D] text-white px-4 sm:px-8 lg:px-4">
+            <div>
+                <marquee class="text-3xl sm:text-4xl lg:text-5xl w-[80%] sm:w-[70%]" behavior="scroll" direction="left">STAY TUNED!</marquee>
+            </div>
+            <div class="flex flex-col gap-3 text-center">
+                <h1 class="text-xl sm:text-2xl lg:text-3xl">A delicious new dining <br/> destination is on its way</h1>
+                <div class="flex justify-center gap-3">
+                    <img class="w-5 sm:w-6 lg:w-8" src="/down-lg-svgrepo-com.svg" alt="down arrow">
+                    <button class="px-4 py-2 bg-white text-[#A9553D] rounded-md hover:bg-gray-200">Join Us</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="flex justify-center items-center flex-col gap-6 w-full h-[50vh] sm:h-[60vh] lg:h-[50vh] text-center">
+            <div>
+                <h1 class="text-xl sm:text-2xl lg:text-3xl">SUBSCRIBE</h1>
+            </div>
+            <img src="https://static.wixstatic.com/media/11062b_ecc8a610417c4f5fbc5d9c623db4ad1b~mv2.jpg/v1/crop/x_672,y_0,w_2935,h_2855/fill/w_324,h_302,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/Tattooed%20Chef.jpg" alt="Chef Image" class=" sm:h-60 lg:h-72 object-cover">
+            <h1 class="text-3xl sm:text-4xl lg:text-5xl">COMING SOON</h1>
+        </div>
+
+        <div class="flex justify-center items-center w-full h-[50vh] sm:h-[60vh] lg:h-[50vh]">
+            <img class="w-full h-full object-cover rounded-lg" src="https://static.wixstatic.com/media/11062b_f4bbc043357c42c79f98d78609a757ee~mv2.jpg/v1/fill/w_545,h_502,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/11062b_f4bbc043357c42c79f98d78609a757ee~mv2.jpg" alt="Image">
+        </div>
+
+        <div class="bg-[#DDBEEA] w-full h-[50vh] sm:h-[60vh] lg:h-[50vh] flex flex-col items-center justify-center gap-6 px-4 sm:px-8 lg:px-4">
+            <div class="flex items-end w-full justify-center sm:ml-[15%] lg:ml-[17%]">
+                <h1 class="text-3xl sm:text-4xl lg:text-5xl mr-6">BE FIRST IN LINE</h1>
+            </div>
+            <div class="flex flex-col w-[80%] sm:w-[60%] lg:w-[40%] gap-6">
+                <label for="email" class="text-xl sm:text-2xl lg:text-3xl">Email*</label>
+                <input id="email" class="border-2 border-t-0 border-r-0 border-l-0 focus:ring-0 text-xl p-2" type="email" placeholder="Enter your email" />
+            </div>
+            <div class="flex flex-col sm:flex-row justify-center gap-4 items-center">
+                <div class="flex gap-2 items-center justify-center">
+                    <input class="w-5 h-5 sm:w-6 sm:h-6" type="checkbox" id="subscribe">
+                    <label class="text-lg sm:text-xl lg:text-xl" for="subscribe">Yes, subscribe me to <br/> your newsletter.*</label>
+                </div>
+                <div>
+                    <button class="text-white bg-[#2E0F13] px-4 py-2 rounded-md hover:bg-[#4A151A]">Submit</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="flex justify-center items-center object-scale-down w-full h-[50vh] sm:h-[60vh] lg:h-[50vh]">
+            <img class="w-full h-full object-cover rounded-lg" src="https://static.wixstatic.com/media/11062b_d0b022247a48409fb2a9d76e6b0f0010~mv2.jpg/v1/fill/w_327,h_502,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/11062b_d0b022247a48409fb2a9d76e6b0f0010~mv2.jpg" alt="Image">
+        </div>
+    </div>
+
+    <script src="/script.js"></script>
+</body>
+</html>
